@@ -86,7 +86,7 @@ def main():
     (temp/'Home.md').write_text('\n'.join(home).rstrip() + '\n')
     (temp/'All-Pages.md').write_text('\n'.join(index).rstrip() + '\n')
     (temp/'_Sidebar.md').write_text('\n'.join(sidebar).rstrip() + '\n')
-    (temp/'_Footer.md').write_text('Scholay · [官方网站](https://www.scholay.com/) · [官网文档](https://www.scholay.com/wiki/) · [内容源与贡献](https://github.com/scholay/scholay-wiki)\n')
+    (temp/'_Footer.md').write_text('Scholay · [官方网站](https://www.scholay.com/) · [官网文档](https://www.scholay.com/wiki/) · [内容源与贡献](https://github.com/scholay-academic/wiki)\n')
     # Validate every local Markdown page link before replacing the prior build.
     for file in temp.glob('*.md'):
         for url in re.findall(r'\]\(([^\s)]+)\)',file.read_text()):
@@ -97,7 +97,7 @@ def main():
                 raise ValueError(f'Broken Wiki link: {file.name}: {url}')
     if output.exists(): shutil.rmtree(output)
     temp.replace(output)
-    dump(ROOT/'build/github-wiki-receipt.json',{'remote':'git@github.com:scholay/scholay-wiki.wiki.git','published':False,
+    dump(ROOT/'build/github-wiki-receipt.json',{'remote':'git@github.com:scholay-academic/wiki.wiki.git','published':False,
         'files':{str(p.relative_to(output)):digest(p.read_bytes()) for p in sorted(output.rglob('*')) if p.is_file()}})
     print(f'Exported {len(list(output.glob("*.md")))} Markdown files to {output}. No remote changes.')
 

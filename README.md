@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://www.scholay.com">Official Website</a>
   ·
-  <a href="https://github.com/scholay">GitHub</a>
+  <a href="https://github.com/scholay-academic">GitHub</a>
   ·
   <strong>AI academic search · review · writing · library</strong>
 </p>
@@ -39,33 +39,26 @@
   </picture>
 </div>
 
-## Scholay
+## Scholay AI4S
 
-Scholay is building an AI-native academic workspace for researchers, students, editors, and knowledge teams. It brings scholarly search, paper understanding, peer-review assistance, LaTeX writing, and research library workflows into one focused product surface.
+This repository is the user manual of Scholay's academic tools. It covers three of them:
 
-## Open Source Preview
+| | What it is | Where |
+| --- | --- | --- |
+| **scholay.com** | The online service: academic search, journals, AI review, Prism LaTeX writing, a research library and the assistant | [www.scholay.com](https://www.scholay.com) |
+| **Scholay Workbench** | A local research-writing workbench inside Obsidian: one library of sources, versioned manuscripts, PDF and Word built from fixed inputs, any ACP agent as the assistant | [workbench](https://github.com/scholay-academic/workbench) |
+| **Scholay Skills** | A curated, links-only index of open-source agent skills for research, arranged by the Workbench's tasks | [skills](https://github.com/scholay-academic/skills) |
 
-Scholay is preparing to open source more of our work. Stay tuned.
+The manual is written in Chinese. User guides live here; developer documentation stays in each product's repository.
 
-If Scholay is valuable to your research workflow, please give us a star.
+## Contents
 
-<p align="center">
-  <a href="https://www.scholay.com"><strong>www.scholay.com</strong></a>
-  ·
-  <a href="https://github.com/scholay/scholay/stargazers">Star Scholay on GitHub</a>
-</p>
+- [Navigation](wiki/导航.md) and [all entries](wiki/索引.md)
+- scholay.com: getting started, discovery, research AI, knowledge, membership, mobile, policies, history (`wiki/pages/<category>/`)
+- Workbench: introduction, install and a first project, library and projects, manuscript and versions, PDF and Word output, the assistant (`wiki/pages/workbench/`)
+- Skills: the index, and how the Workbench uses skills (`wiki/pages/skills/`)
 
-## Product Surfaces
-
-- **Academic Search**: fast discovery over papers, authors, journals, and research context.
-- **AI Review**: structured peer-review assistance for manuscripts, theses, and journal submissions.
-- **Prism Writing**: AI-native LaTeX writing workspace for academic drafting and revision.
-- **Research Library**: personal paper collections, staging areas, notes, and reusable context.
-- **Agent Workspace**: task-oriented academic agents with search, reasoning, and document context.
-
-## Stack
-
-Go · Gin · MySQL · Redis · React · TypeScript · Vite · Tailwind · Docker · Nginx
+How the manual is maintained (Markdown pages, Excalidraw boards, the catalog and the GitHub Wiki mirror) is in [开始](wiki/开始.md).
 
 ---
 
@@ -81,7 +74,7 @@ Go · Gin · MySQL · Redis · React · TypeScript · Vite · Tailwind · Docker
 <p align="center">
   <a href="https://www.scholay.com">官网</a>
   ·
-  <a href="https://github.com/scholay">GitHub</a>
+  <a href="https://github.com/scholay-academic">GitHub</a>
   ·
   <strong>AI 学术检索 · 审稿 · 写作 · 文献库</strong>
 </p>
@@ -102,33 +95,26 @@ Go · Gin · MySQL · Redis · React · TypeScript · Vite · Tailwind · Docker
   </picture>
 </div>
 
-## Scholay
+## Scholay AI4S
 
-Scholay 正在构建面向研究者、学生、编辑和知识团队的 AI 原生学术工作台。它把学术检索、论文理解、同行评审辅助、LaTeX 写作和个人文献库流程整合到一个专注的产品界面里。
+这里是 Scholay 学术工具的用户手册，讲三样东西：
 
-## 开源预告
+| | 是什么 | 在哪里 |
+| --- | --- | --- |
+| **scholay.com** | 线上服务：学术检索、期刊、AI 审稿、Prism LaTeX 写作、文献库和智能助手 | [www.scholay.com](https://www.scholay.com) |
+| **学术工作台 Scholay Workbench** | 运行在 Obsidian 里的本地研究写作工作台：一个资料库，稿件改动都有版本记录，PDF 和 Word 从固定输入构建，任何 ACP 智能体都能当助手 | [workbench](https://github.com/scholay-academic/workbench) |
+| **科研 Skills 索引** | 开源科研 agent skills 的精选索引，只放链接，按 Workbench 的任务分类 | [skills](https://github.com/scholay-academic/skills) |
 
-Scholay 正在准备逐步开源，敬请期待。
+用户手册放在这里；各产品的开发文档留在各自的仓库。
 
-如果我们的产品对你有价值，欢迎给我们一个 Star。
+## 目录
 
-<p align="center">
-  <a href="https://www.scholay.com"><strong>www.scholay.com</strong></a>
-  ·
-  <a href="https://github.com/scholay/scholay/stargazers">给 Scholay 一个 Star</a>
-</p>
+- [线上导航](wiki/导航.md) · [全部词条](wiki/索引.md)
+- scholay.com：开始使用、学术发现、科研 AI、知识、会员、移动端、规则、历史（`wiki/pages/<分类>/`）
+- 学术工作台：简介、安装与第一个项目、资料库与项目、稿件与版本、PDF 与 Word 输出、助手与智能体（`wiki/pages/workbench/`）
+- 科研 Skills：索引，以及 Workbench 如何使用 skills（`wiki/pages/skills/`）
 
-## 产品矩阵
-
-- **学术检索**：面向论文、作者、期刊与研究语境的快速检索。
-- **AI 审稿**：为论文、学位论文和投稿稿件提供结构化评审辅助。
-- **Prism 写作**：面向 LaTeX 的 AI 原生学术写作与修订工作台。
-- **文献库**：个人文献集、检索暂存区、笔记和可复用研究上下文。
-- **智能体工作区**：面向任务的学术智能体，结合检索、推理与文档上下文。
-
-## 技术栈
-
-Go · Gin · MySQL · Redis · React · TypeScript · Vite · Tailwind · Docker · Nginx
+正文、画布、目录和 GitHub Wiki 镜像怎么维护，见[开始](wiki/开始.md)。
 
 <p align="center">
   <sub>Scholay brand system: Playfair Display wordmark · Inter UI · #CC2222 · #2A7A2A · #D4A017 · #111111</sub>
