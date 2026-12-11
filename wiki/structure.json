@@ -320,6 +320,42 @@
           "backup-and-restore-boundary"
         ]
       }
+    ],
+    "workbench": [
+      {
+        "id": "start",
+        "title": "认识与安装",
+        "articles": [
+          "workbench",
+          "workbench-install"
+        ]
+      },
+      {
+        "id": "writing",
+        "title": "资料、稿件与版本",
+        "articles": [
+          "workbench-library-and-projects",
+          "workbench-manuscript-versions"
+        ]
+      },
+      {
+        "id": "delivery",
+        "title": "输出与助手",
+        "articles": [
+          "workbench-outputs",
+          "workbench-assistant"
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "skills",
+        "title": "找到并使用 skills",
+        "articles": [
+          "skills-index",
+          "skills-with-workbench"
+        ]
+      }
     ]
   },
   "workflow": [
@@ -402,6 +438,14 @@
         "terms",
         "roadmap",
         "other"
+      ]
+    },
+    {
+      "id": "workbench",
+      "title": "本地工作台与 Skills",
+      "navigation": [
+        "workbench",
+        "skills"
       ]
     }
   ]

@@ -47,6 +47,18 @@
       "shortTitle": "历史",
       "slug": "history",
       "title": "历史与兼容"
+    },
+    {
+      "description": "本地研究写作工作台：资料库、项目、稿件版本、PDF 与 Word 输出、助手。",
+      "shortTitle": "工作台",
+      "slug": "workbench",
+      "title": "学术工作台"
+    },
+    {
+      "description": "开源科研 agent skills 索引，以及 Workbench 如何使用 skills。",
+      "shortTitle": "Skills",
+      "slug": "skills",
+      "title": "科研 Skills"
     }
   ],
   "navigation": [
@@ -1463,6 +1475,80 @@
       "shortTitle": "其他",
       "slug": "other",
       "title": "其他"
+    },
+    {
+      "id": "workbench",
+      "title": "学术工作台",
+      "target": {
+        "articleSlug": "workbench"
+      },
+      "children": [
+        {
+          "id": "workbench-intro",
+          "title": "Workbench 简介",
+          "target": {
+            "articleSlug": "workbench"
+          }
+        },
+        {
+          "id": "workbench-install",
+          "title": "安装与第一个项目",
+          "target": {
+            "articleSlug": "workbench-install"
+          }
+        },
+        {
+          "id": "workbench-library",
+          "title": "资料库与项目",
+          "target": {
+            "articleSlug": "workbench-library-and-projects"
+          }
+        },
+        {
+          "id": "workbench-versions",
+          "title": "稿件与版本",
+          "target": {
+            "articleSlug": "workbench-manuscript-versions"
+          }
+        },
+        {
+          "id": "workbench-outputs",
+          "title": "PDF 与 Word 输出",
+          "target": {
+            "articleSlug": "workbench-outputs"
+          }
+        },
+        {
+          "id": "workbench-assistant",
+          "title": "助手与智能体",
+          "target": {
+            "articleSlug": "workbench-assistant"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "科研 Skills",
+      "target": {
+        "articleSlug": "skills-index"
+      },
+      "children": [
+        {
+          "id": "skills-index",
+          "title": "科研 Skills 索引",
+          "target": {
+            "articleSlug": "skills-index"
+          }
+        },
+        {
+          "id": "skills-with-workbench",
+          "title": "在 Workbench 中使用 Skills",
+          "target": {
+            "articleSlug": "skills-with-workbench"
+          }
+        }
+      ]
     }
   ],
   "articles": [
@@ -4168,6 +4254,189 @@
       "path": "wiki/pages/research-ai/stat-lab-method-boundary.md",
       "sha256": "6c153ef33d63034c98b4dae5886ba6326be443fd7a472714ae8bd98da327f4cf",
       "source": "https://www.scholay.com/wiki/stat-lab-method-boundary.md"
+    },
+    {
+      "slug": "workbench",
+      "title": "学术工作台 Scholay Workbench",
+      "summary": "运行在 Obsidian 里的本地研究写作工作台：一个资料库，多个项目，稿件的每次改动都有版本记录，PDF 和 Word 从固定输入构建。",
+      "category": "workbench",
+      "kind": "overview",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "Workbench",
+        "学术工作台",
+        "本地工作台"
+      ],
+      "related": [
+        "workbench-install",
+        "workbench-assistant",
+        "skills-with-workbench"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench.md"
+    },
+    {
+      "slug": "workbench-install",
+      "title": "安装与第一个项目",
+      "summary": "从源码安装 Workbench 到一个专用的 Obsidian 仓库，设置数据文件夹，并用示例项目走一遍完整流程。",
+      "category": "workbench",
+      "kind": "feature",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "安装",
+        "第一个项目"
+      ],
+      "related": [
+        "workbench",
+        "workbench-library-and-projects"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench-install.md"
+    },
+    {
+      "slug": "workbench-library-and-projects",
+      "title": "资料库与项目",
+      "summary": "所有项目共用一个资料库；项目是仓库里一个固定结构的文件夹，包含稿件、笔记、图表和数据。",
+      "category": "workbench",
+      "kind": "feature",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "资料库",
+        "项目",
+        "数据集"
+      ],
+      "related": [
+        "workbench-manuscript-versions",
+        "workbench-outputs"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench-library-and-projects.md"
+    },
+    {
+      "slug": "workbench-manuscript-versions",
+      "title": "稿件与版本",
+      "summary": "稿件的每次改动都是一条版本记录；助手的修改以提议的形式出现，接受后才写入；引用用 [@键] 插入并有引用检查。",
+      "category": "workbench",
+      "kind": "feature",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "版本",
+        "提议",
+        "引用检查"
+      ],
+      "related": [
+        "workbench-library-and-projects",
+        "workbench-assistant"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench-manuscript-versions.md"
+    },
+    {
+      "slug": "workbench-outputs",
+      "title": "PDF 与 Word 输出",
+      "summary": "输出页按用途构建 PDF、可编辑的 Word、网页和幻灯片；构建在隔离环境里用固定副本运行，自动检查之外，版式由人确认后才能交付。",
+      "category": "workbench",
+      "kind": "feature",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "构建",
+        "PDF",
+        "Word",
+        "格式核对"
+      ],
+      "related": [
+        "workbench-manuscript-versions"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench-outputs.md"
+    },
+    {
+      "slug": "workbench-assistant",
+      "title": "助手与智能体",
+      "summary": "Workbench 的助手是外部智能体（Codex、Claude Code、Cursor 等），通过 Scholay 的工具读资料、提修改；终端里的智能体只能在你从 Obsidian 打开的会话里使用这些工具。",
+      "category": "workbench",
+      "kind": "feature",
+      "status": "experimental",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "助手",
+        "智能体",
+        "ACP",
+        "Claude Code",
+        "Codex"
+      ],
+      "related": [
+        "skills-with-workbench",
+        "workbench-manuscript-versions"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/workbench/workbench-assistant.md"
+    },
+    {
+      "slug": "skills-index",
+      "title": "科研 Skills 索引",
+      "summary": "Scholay 整理的开源科研 agent skills 索引：只放链接、注明原项目和许可证，按科研任务分类，每周检查链接。",
+      "category": "skills",
+      "kind": "overview",
+      "status": "current",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "skills",
+        "技能索引"
+      ],
+      "related": [
+        "skills-with-workbench"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/skills/skills-index.md"
+    },
+    {
+      "slug": "skills-with-workbench",
+      "title": "在 Workbench 中使用 Skills",
+      "summary": "Workbench 的助手按任务读取 Scholay 自己的入口 skill；社区 skill 目前作为参考，引擎接入外部 skill 尚在规划。",
+      "category": "skills",
+      "kind": "feature",
+      "status": "planned",
+      "audience": [
+        "研究者",
+        "学生"
+      ],
+      "aliases": [
+        "入口 skill",
+        "社区 skill"
+      ],
+      "related": [
+        "skills-index",
+        "workbench-assistant"
+      ],
+      "updated_at": "2026-12-11T12:00:00+08:00",
+      "path": "wiki/pages/skills/skills-with-workbench.md"
     }
   ]
 }

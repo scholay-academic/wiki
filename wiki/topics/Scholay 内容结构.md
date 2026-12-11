@@ -13,3 +13,5 @@ scholay_generated: graph-topic
 - [[wiki/topics/mobile/移动端与小程序|移动端与小程序]]
 - [[wiki/topics/policies/政策与边界|政策与边界]]
 - [[wiki/topics/history/历史与兼容|历史与兼容]]
+- [[wiki/topics/workbench/学术工作台|学术工作台]]
+- [[wiki/topics/skills/科研 Skills|科研 Skills]]
